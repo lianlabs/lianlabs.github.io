@@ -7,33 +7,12 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;width:min(1110px,90%);background:#f6f5ef;color:#142c2b;font:17px/1.55 system-ui,sans-serif}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav,footer{padding:24px 0;border-bottom:1px solid #aebbb3}a{color:inherit;text-underline-offset:5px}nav a{margin-left:20px}small,nav,footer,label,output{font:600 13px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.045em}header,section{padding:clamp(40px,6vw,80px) 0;border-bottom:1px solid #aebbb3}header,.grid{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}h1,h2,h3{letter-spacing:-.05em;line-height:1.07;margin:16px 0}h1{font-size:clamp(52px,8vw,100px)}h2{font-size:clamp(31px,4vw,50px)}h3{font-size:26px}p{max-width:55ch}small{color:#136459}figure{background:#0e3435;color:#f6f5ef;padding:7%;margin:0;border-radius:14px;box-shadow:0 7px 0 #bdd2c5}figure small{color:#9fe4ce}.lamps{display:flex;gap:3%;padding:38px 0 15px}.lamps i{width:10%;aspect-ratio:1;border-radius:6px;background:#285052;box-shadow:inset 0 0 0 1px #658080}.lamps .on{background:#ffb657;box-shadow:0 0 16px #ffb65766,inset 0 0 0 2px #ffdc92}input{width:100%;accent-color:#ffb657;margin:22px 0;cursor:pointer}figcaption{font-size:14px;color:#c8e0d9;margin-top:16px}article{padding:24px 0;border-top:1px solid #bec7bf}.grid{align-items:start;margin-top:34px;row-gap:0}.pill{background:#fbd39b;padding:6px 10px;border-radius:4px;color:#402902}footer{padding-bottom:56px}@media(max-width:730px){header,.grid{grid-template-columns:1fr;gap:18px}nav a{margin:0 12px 0 0}body{font-size:16px}.row{gap:8px}small,output{font-size:12px}}
 </style>
-<nav><strong>JL / NEW JERSEY</strong><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="https://www.linkedin.com/in/jason-lian-348b562a4/">LinkedIn ↗</a></div></nav>
-<header><div><small class="pill">SEEKING SUMMER 2027 INTERNSHIPS</small><h1>Jason Lian</h1><p>I study electrical and computer engineering at Rutgers University–New Brunswick. I like debugging problems I can trace from a line of C to a signal on a wire.</p><small>COMPUTER ENGINEERING · CS MINOR · MAY 2028</small></div>
-<figure><div class="row"><small>01 / LIGHT SENSOR</small><small>74HC595</small></div>
-<div class="lamps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-<div class="row"><output id="bits">00011111</output><output id="count">5 LEDs on</output></div>
-<input type="range" min="0" max="1023" value="200" id="adc" aria-label="Simulated 10-bit analog reading">
-<div class="row"><label for="adc">Analog reading</label><output id="val">200 / 1023</output></div>
-<figcaption>Move the slider to simulate my Arduino display, which began as a kit lesson. Each 40 counts lights another LED. At 320, all eight are on. A shift register drives the display from three digital pins.</figcaption></figure></header>
-<main><section id="work"><small>SELECTED PROJECTS</small><h2>What I built and tested</h2><div class="grid">
-<article><small>02 / DIGITAL LOGIC · BREADBOARD</small><h3>A crossing light that ignored its button</h3><p>For a Rutgers lab, I built a pedestrian-crossing controller from flip-flops, logic gates and a 555 timer. The lights changed in the right order, but pressing the button did nothing.</p><p>The correct order told me the timer and output logic were working. That narrowed the fault to the next-state logic for one state.</p></article>
-<article><small>03 / ANALOG ELECTRONICS</small><h3>A filter that hit its target frequency</h3><p>My lab partner and I tuned an op-amp bandpass filter to about 1.2 kHz. We still couldn't reliably decode the Morse message.</p><p>A frequency sweep showed a passband too wide to reject the nearby tones. We concluded that one op-amp stage wasn't enough.</p></article>
-<article><small>04 / SYSTEMVERILOG · DIGITAL LOGIC</small><h3>Working with 64-bit words</h3><p>A classmate and I implemented arithmetic, bitwise operations, shifts and rotations in a 64-bit ALU. For a rotate, the bits shifted out of one end have to reappear at the other. We combined two opposing shifts with a bitwise OR.</p></article>
-<article><small>05 / PYTHON · ROBOTICS</small><h3>Rutgers IEEE VEXU</h3><p>On the collegiate robotics team, I’ve contributed to CAD design, assembly and Python programming. I enjoy the part of integration where we can compare a software command with the movement we see on the robot.</p></article>
-</div></section>
+<nav><strong>JL / NEW JERSEY</strong><div><a href="#work">Education</a><a href="#experience">Experience</a><a href="https://www.linkedin.com/in/jason-lian-348b562a4/">LinkedIn ↗</a></div></nav>
+<header><div><small class="pill">SEEKING SUMMER 2027 INTERNSHIPS</small><h1>Jason Lian</h1><p>I study electrical and computer engineering at Rutgers University–New Brunswick. I’m interested in embedded systems, hardware testing and digital design.</p></div>
+<figure id="work" style="color:white"><h3>Rutgers University</h3><p>Computer Engineering option<br>Computer Science minor<br>Expected May 2028</p><p>My coursework includes digital logic, computer architecture, systems programming and linear systems.</p><p>Rutgers IEEE VEXU Robotics team member since 2024.</p></figure></header>
+<main>
 <section id="experience"><small>EXPERIENCE</small><h2>In the field and on campus</h2>
 <article><div class="row"><h3>Veritas Solutions Group</h3><small>JUN – AUG 2026</small></div><b>Commissioning Engineering Intern · New York</b><p>I inspected air-handling units, chillers, cooling towers and fire alarm systems, then recorded equipment conditions and deficiencies in FacilityGrid for follow-up.</p></article>
 <article><div class="row"><h3>Rutgers Math and Science Learning Center</h3><small>SEP 2024 – PRESENT</small></div><b>IT Support Assistant · Academic year</b><p>I troubleshoot hardware, software, connectivity and printing problems for students and staff and document support requests.</p></article></section></main>
 <footer>JASON LIAN / RUTGERS ENGINEERING <a href="https://www.linkedin.com/in/jason-lian-348b562a4/">Connect on LinkedIn ↗</a></footer>
-<script>
-const slider=document.querySelector('#adc');
-function display(){
- const n=Math.min(8,Math.floor(Number(slider.value)/40));
- document.querySelectorAll('.lamps i').forEach((el,i)=>el.classList.toggle('on',i>=8-n));
- document.querySelector('#bits').textContent=(2**n-1).toString(2).padStart(8,'0');
- document.querySelector('#count').textContent=n+(n===1?' LED':' LEDs')+' on';
- document.querySelector('#val').textContent=slider.value+' / 1023';
-}
-slider.addEventListener('input',display);display();
-</script>
 </html>
